@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 2915 · Host · Organization</title><meta name="description" content="A place for everything, so your home works for you instead of against you.">
+<style>
+:root{--c:#7c3aed;--soft:#f5f3ff}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.bar{height:14px;background:#e7e5e4;border-radius:7px;overflow:hidden}.bar div{height:100%;background:var(--c)}
+</style></head><body class="layout0">
+<header><div class="icon">🗂️</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="organization"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 2915 · <a href="https://allyxzs.github.io/ara2999/" id="home"></a></footer>
+<script>
+const D={"num": 2915, "role": 0, "theme": "organization", "kind": "checklist", "content": {"base": null, "facts": [{"en": "The most useful organising rule is simple: everything you keep should have one clear, fixed home.", "es": "La regla de organización más útil es simple: todo lo que guardas debe tener un lugar claro y fijo.", "pt": "A regra de organização mais útil é simples: tudo o que você guarda deve ter um lugar claro e fixo."}, {"en": "Storing items where you actually use them saves far more time than storing them where they merely fit.", "es": "Guardar los objetos donde realmente los usas ahorra mucho más tiempo que guardarlos solo donde caben.", "pt": "Guardar os itens onde você realmente os usa economiza muito mais tempo do que guardá-los apenas onde eles cabem."}, {"en": "Vertical storage, such as shelves and wall hooks, can double the usable space in a small room.", "es": "El almacenamiento vertical, como estantes y ganchos de pared, puede duplicar el espacio útil de una habitación pequeña.", "pt": "O armazenamento vertical, como prateleiras e ganchos de parede, pode dobrar o espaço útil de um cômodo pequeno."}, {"en": "Labelling boxes and containers means you can find things without opening every single one.", "es": "Etiquetar cajas y recipientes te permite encontrar las cosas sin tener que abrirlos todos.", "pt": "Etiquetar caixas e recipientes permite encontrar as coisas sem precisar abrir todos eles."}, {"en": "A ten-minute nightly reset, returning items to their homes, prevents small messes from becoming weekend projects.", "es": "Un orden nocturno de diez minutos, devolviendo cada objeto a su lugar, evita que los pequeños desórdenes se conviertan en proyectos de fin de semana.", "pt": "Uma arrumação noturna de dez minutos, devolvendo cada item ao seu lugar, evita que pequenas bagunças virem projetos de fim de semana."}, {"en": "If you have not used an item in a year and it has no sentimental value, it is usually safe to donate or recycle it.", "es": "Si no has usado un objeto en un año y no tiene valor sentimental, normalmente es seguro donarlo o reciclarlo.", "pt": "Se você não usou um item em um ano e ele não tem valor sentimental, geralmente é seguro doá-lo ou reciclá-lo."}], "items": [{"amount": 30, "detail": {"en": "Add hooks for coats and bags, a tray for keys and a shoe rack; a landing zone stops clutter spreading.", "es": "Instala ganchos para abrigos y bolsos, una bandeja para las llaves y un zapatero; una zona de llegada evita que el desorden se extienda.", "pt": "Instale ganchos para casacos e bolsas, uma bandeja para chaves e uma sapateira; uma zona de chegada impede a bagunça de se espalhar."}, "name": {"en": "Entryway", "es": "Entrada de la casa", "pt": "Entrada da casa"}}, {"amount": 45, "detail": {"en": "Group foods by type, put older items at the front, and use clear labelled containers for staples.", "es": "Agrupa los alimentos por tipo, pon los más antiguos delante y usa recipientes transparentes etiquetados para los básicos.", "pt": "Agrupe os alimentos por tipo, coloque os mais antigos na frente e use recipientes transparentes etiquetados para os itens básicos."}, "name": {"en": "Kitchen pantry", "es": "Despensa de la cocina", "pt": "Despensa da cozinha"}}, {"amount": 60, "detail": {"en": "Sort clothes by category, donate what no longer fits, and keep daily items at eye level.", "es": "Ordena la ropa por categoría, dona lo que ya no te queda y mantén las prendas diarias a la altura de los ojos.", "pt": "Separe as roupas por categoria, doe o que não serve mais e mantenha os itens diários na altura dos olhos."}, "name": {"en": "Wardrobe", "es": "Armario ropero", "pt": "Guarda-roupa"}}, {"amount": 25, "detail": {"en": "Keep only daily tools on the desk, file papers the same day, and bundle cables to cut visual noise.", "es": "Mantén en el escritorio solo las herramientas diarias, archiva los papeles el mismo día y agrupa los cables para reducir el ruido visual.", "pt": "Mantenha na mesa só as ferramentas diárias, arquive papéis no mesmo dia e agrupe os cabos para reduzir a poluição visual."}, "name": {"en": "Desk and workspace", "es": "Escritorio y espacio de trabajo", "pt": "Mesa e espaço de trabalho"}}, {"amount": 20, "detail": {"en": "Check expiry dates on medicines and cosmetics, and store cleaning products away from toiletries.", "es": "Revisa las fechas de caducidad de medicamentos y cosméticos, y guarda los productos de limpieza separados de los artículos de higiene.", "pt": "Confira as validades de remédios e cosméticos e guarde produtos de limpeza separados dos itens de higiene."}, "name": {"en": "Bathroom cabinet", "es": "Armario del baño", "pt": "Armário do banheiro"}}, {"amount": 35, "detail": {"en": "Group books and objects by theme, leave some empty space, and use baskets to contain small items.", "es": "Agrupa libros y objetos por tema, deja algo de espacio vacío y usa cestas para contener los objetos pequeños.", "pt": "Agrupe livros e objetos por tema, deixe algum espaço vazio e use cestos para conter itens pequenos."}, "name": {"en": "Living room shelves", "es": "Estantes del salón", "pt": "Prateleiras da sala"}}], "name": {"en": "Organization", "es": "Organización", "pt": "Organização"}, "quiz": [{"answer": 1, "options": [{"en": "Buy more storage boxes first", "es": "Comprar primero más cajas de almacenamiento", "pt": "Comprar mais caixas organizadoras primeiro"}, {"en": "Everything kept should have one clear, fixed home", "es": "Todo lo que se guarda debe tener un lugar claro y fijo", "pt": "Tudo o que se guarda deve ter um lugar claro e fixo"}, {"en": "Hide everything out of sight, anywhere", "es": "Esconder todo fuera de la vista, en cualquier sitio", "pt": "Esconder tudo fora da vista, em qualquer lugar"}], "q": {"en": "What is the golden rule of home organisation?", "es": "¿Cuál es la regla de oro de la organización del hogar?", "pt": "Qual é a regra de ouro da organização doméstica?"}}, {"answer": 0, "options": [{"en": "Where you actually use them", "es": "Donde realmente los usas", "pt": "Onde você realmente os usa"}, {"en": "In the highest cupboard available", "es": "En el armario más alto disponible", "pt": "No armário mais alto disponível"}, {"en": "In a labelled box in the garage", "es": "En una caja etiquetada en el garaje", "pt": "Em uma caixa etiquetada na garagem"}], "q": {"en": "Where is the best place to store everyday items?", "es": "¿Cuál es el mejor lugar para guardar los objetos de uso diario?", "pt": "Qual é o melhor lugar para guardar itens de uso diário?"}}, {"answer": 2, "options": [{"en": "It makes the room look taller but stores nothing", "es": "Hace que la habitación parezca más alta, pero no guarda nada", "pt": "Ele faz o cômodo parecer mais alto, mas não guarda nada"}, {"en": "It only works in kitchens", "es": "Solo funciona en cocinas", "pt": "Ele só funciona em cozinhas"}, {"en": "Shelves and hooks can double the usable storage space", "es": "Los estantes y ganchos pueden duplicar el espacio útil de almacenamiento", "pt": "Prateleiras e ganchos podem dobrar o espaço útil de armazenamento"}], "q": {"en": "How does vertical storage help a small room?", "es": "¿Cómo ayuda el almacenamiento vertical a una habitación pequeña?", "pt": "Como o armazenamento vertical ajuda um cômodo pequeno?"}}], "tagline": {"en": "A place for everything, so your home works for you instead of against you.", "es": "Un lugar para cada cosa, para que tu hogar trabaje a tu favor y no en tu contra.", "pt": "Um lugar para cada coisa, para a sua casa trabalhar a seu favor, e não contra você."}, "terms": [{"def": {"en": "Removing items you no longer need, use or love, so the things that remain are easier to organise.", "es": "Retirar los objetos que ya no necesitas, usas o amas, para que lo que queda sea más fácil de organizar.", "pt": "Retirar itens que você não precisa, não usa ou não ama mais, para que o restante seja mais fácil de organizar."}, "term": {"en": "Decluttering", "es": "Despejar", "pt": "Destralhar"}}, {"def": {"en": "A defined spot near the entrance for keys, bags and mail, so they do not spread through the house.", "es": "Un punto definido cerca de la entrada para llaves, bolsos y correo, para que no se extiendan por la casa.", "pt": "Um ponto definido perto da entrada para chaves, bolsas e correspondências, para que não se espalhem pela casa."}, "term": {"en": "Landing zone", "es": "Zona de llegada", "pt": "Zona de chegada"}}, {"def": {"en": "First in, first out: using older stock before newer stock, which reduces food waste in the pantry.", "es": "Primero en entrar, primero en salir: usar las existencias más antiguas antes que las nuevas, lo que reduce el desperdicio de alimentos en la despensa.", "pt": "Primeiro que entra, primeiro que sai: usar o estoque mais antigo antes do novo, o que reduz o desperdício de alimentos na despensa."}, "term": {"en": "FIFO", "es": "FIFO (primero en entrar, primero en salir)", "pt": "PEPS (primeiro que entra, primeiro que sai)"}}, {"def": {"en": "Dividing a room or cupboard into areas by activity, so related items live together near where they are used.", "es": "Dividir una habitación o armario en zonas por actividad, para que los objetos relacionados vivan juntos cerca de donde se usan.", "pt": "Dividir um cômodo ou armário em áreas por atividade, para que itens relacionados fiquem juntos, perto de onde são usados."}, "term": {"en": "Zoning", "es": "Zonificación", "pt": "Zoneamento"}}], "unit": {"en": "min", "es": "min", "pt": "min"}}, "str": {"en": {"facts": "Home facts", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Theme tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "total": "Total", "selected": "Selected", "glossary": "Key terms", "servings": "Servings / guests", "scaled": "Scaled amounts", "width": "Room width (m)", "length": "Room length (m)", "area": "Room area (m²):", "piece": "Piece", "share": "of the room", "lux": "Target light (lux)", "lumens": "Lumens needed (approx.):", "wake": "Wake-up time", "bedtimes": "Suggested bedtimes (90-min cycles + ~14 min to fall asleep):", "cycles": "cycles", "add": "Add", "item": "Item", "qty": "Qty", "price": "Price each", "records": "My records", "remove": "Remove", "grandTotal": "Estimated total:", "reference": "Reference list", "volume": "Home volume to pack (m³)", "boxVol": "Box volume (m³)", "boxes": "Boxes needed (approx.):", "goal": "Savings goal (BRL)", "months": "Months", "monthly": "Save per month:", "pagesLeft": "Pages left", "pagesDay": "Pages per day", "days": "Days to finish:", "finish": "Finish date (approx.):", "plan": "My plan", "generate": "Generate", "checklist": "Checklist", "logTitle": "Title", "logDetail": "Detail"}, "pt": {"facts": "Fatos da casa", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta do tema", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "total": "Total", "selected": "Selecionado", "glossary": "Termos-chave", "servings": "Porções / convidados", "scaled": "Quantidades ajustadas", "width": "Largura do cômodo (m)", "length": "Comprimento do cômodo (m)", "area": "Área do cômodo (m²):", "piece": "Móvel", "share": "do cômodo", "lux": "Luz desejada (lux)", "lumens": "Lúmens necessários (aprox.):", "wake": "Hora de acordar", "bedtimes": "Horários sugeridos para dormir (ciclos de 90 min + ~14 min para adormecer):", "cycles": "ciclos", "add": "Adicionar", "item": "Item", "qty": "Qtd.", "price": "Preço unitário", "records": "Meus registros", "remove": "Remover", "grandTotal": "Total estimado:", "reference": "Lista de referência", "volume": "Volume a embalar (m³)", "boxVol": "Volume da caixa (m³)", "boxes": "Caixas necessárias (aprox.):", "goal": "Meta de economia (R$)", "months": "Meses", "monthly": "Guardar por mês:", "pagesLeft": "Páginas restantes", "pagesDay": "Páginas por dia", "days": "Dias para terminar:", "finish": "Data de término (aprox.):", "plan": "Meu plano", "generate": "Gerar", "checklist": "Checklist", "logTitle": "Título", "logDetail": "Detalhe"}, "es": {"facts": "Datos del hogar", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta del tema", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "total": "Total", "selected": "Seleccionado", "glossary": "Términos clave", "servings": "Porciones / invitados", "scaled": "Cantidades ajustadas", "width": "Ancho de la habitación (m)", "length": "Largo de la habitación (m)", "area": "Área de la habitación (m²):", "piece": "Mueble", "share": "de la habitación", "lux": "Luz deseada (lux)", "lumens": "Lúmenes necesarios (aprox.):", "wake": "Hora de despertar", "bedtimes": "Horarios sugeridos para dormir (ciclos de 90 min + ~14 min para dormirse):", "cycles": "ciclos", "add": "Añadir", "item": "Artículo", "qty": "Cant.", "price": "Precio unitario", "records": "Mis registros", "remove": "Quitar", "grandTotal": "Total estimado:", "reference": "Lista de referencia", "volume": "Volumen a embalar (m³)", "boxVol": "Volumen de la caja (m³)", "boxes": "Cajas necesarias (aprox.):", "goal": "Meta de ahorro (BRL)", "months": "Meses", "monthly": "Ahorrar por mes:", "pagesLeft": "Páginas restantes", "pagesDay": "Páginas por día", "days": "Días para terminar:", "finish": "Fecha de fin (aprox.):", "plan": "Mi plan", "generate": "Generar", "checklist": "Lista", "logTitle": "Título", "logDetail": "Detalle"}}, "toolTitle": {"en": "Declutter planner", "pt": "Planejador de organização", "es": "Planificador de organización"}, "roleNames": {"en": "Host", "pt": "Anfitrião", "es": "Anfitrión"}};
+const NS='ara2915:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=v=>Number(v).toLocaleString(undefined,{maximumFractionDigits:2});
+function glossary(){return `<h3>${S().glossary}</h3>`+C().terms.map(t=>`<div class="card"><strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</div>`).join('')}
+function reference(){return `<h3>${S().reference}</h3>`+C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong> · ${num(i.amount)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='scale'){
+  const base=C().base||1;
+  el.innerHTML=`<label>${S().servings} <input id="n" type="number" value="${base}" min="1"></label><h3>${S().scaled}</h3><div id="out"></div>`+glossary();
+  const upd=()=>{const f=Math.max(1,+$('n').value||base)/base;
+   $('out').innerHTML=C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong>: ${num(i.amount*f)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')};
+  $('n').oninput=upd;upd();
+ }
+ else if(k==='checklist'){
+  const done=JSON.parse(localStorage.getItem(NS+'plan')||'[]');
+  el.innerHTML=`<h3>${S().checklist}</h3>`+C().items.map((i,x)=>`<label><input type="checkbox" class="ck" value="${x}" ${done.includes(x)?'checked':''}> <strong>${escH(i.name[lang])}</strong> · ${num(i.amount)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></label>`).join('')+
+  `<div class="bar"><div id="bar" style="width:0%"></div></div><p id="tot"></p><button id="gen">${S().generate}</button><div class="card" id="out"></div>`+glossary();
+  const upd=()=>{const sel=[...el.querySelectorAll('.ck:checked')];const tot=sel.reduce((a,y)=>a+C().items[y.value].amount,0);
+   $('bar').style.width=(sel.length/C().items.length*100)+'%';
+   $('tot').textContent=S().selected+': '+sel.length+'/'+C().items.length+' · '+S().total+': '+num(tot)+' '+C().unit[lang];
+   localStorage.setItem(NS+'plan',JSON.stringify(sel.map(y=>+y.value)))};
+  el.querySelectorAll('.ck').forEach(x=>x.onchange=upd);upd();
+  $('gen').onclick=()=>{const sel=[...el.querySelectorAll('.ck:checked')].map(y=>C().items[y.value].name[lang]);
+   $('out').textContent=S().plan+': '+(sel.join(' → ')||'—')};
+ }
+ else if(k==='area'){
+  el.innerHTML=`<label>${S().width} <input id="w" type="number" value="4" min="0.5" step="0.1"></label>
+  <label>${S().length} <input id="l" type="number" value="5" min="0.5" step="0.1"></label>
+  <label>${S().piece} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${num(i.amount)} m²)</option>`).join('')}</select></label>
+  <div class="card" id="info"></div><p id="out"></p><div class="bar"><div id="bar" style="width:0%"></div></div>`+reference()+glossary();
+  const upd=()=>{const area=Math.max(0.1,+$('w').value)*Math.max(0.1,+$('l').value);const i=C().items[$('sel').value];
+   const pct=Math.min(100,i.amount/area*100);$('bar').style.width=pct+'%';
+   $('info').innerHTML=`<strong>${escH(i.name[lang])}</strong><br><small>${escH(i.detail[lang])}</small>`;
+   $('out').textContent=S().area+' '+num(area)+' · '+i.name[lang]+' = '+num(pct)+'% '+S().share};
+  ['w','l','sel'].forEach(id=>$(id).oninput=upd);upd();
+ }
+ else if(k==='lumens'){
+  el.innerHTML=`<label>${S().width} <input id="w" type="number" value="4" min="0.5" step="0.1"></label>
+  <label>${S().length} <input id="l" type="number" value="5" min="0.5" step="0.1"></label>
+  <label>${S().piece} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${num(i.amount)} lux)</option>`).join('')}</select></label>
+  <label>${S().lux} <input id="lux" type="number" value="300" min="10" step="10"></label><p id="out"></p>`+reference()+glossary();
+  $('sel').onchange=()=>{$('lux').value=C().items[$('sel').value].amount;upd()};
+  const upd=()=>{const area=Math.max(0.1,+$('w').value)*Math.max(0.1,+$('l').value);
+   $('out').textContent=S().area+' '+num(area)+' · '+S().lumens+' '+num(Math.round(area*Math.max(10,+$('lux').value)))};
+  ['w','l','lux'].forEach(id=>$(id).oninput=upd);upd();
+ }
+ else if(k==='sleep'){
+  el.innerHTML=`<label>${S().wake} <input id="wake" type="time" value="07:00"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{const [h,m]=($('wake').value||'07:00').split(':').map(Number);const wake=h*60+m;
+   const opts=[6,5,4].map(c=>{let t=(wake-c*90-14)%1440;if(t<0)t+=1440;
+    return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')+' ('+c+' '+S().cycles+')'});
+   $('out').textContent=S().bedtimes+' '+opts.join(' · ')};
+  $('wake').oninput=upd;upd();
+ }
+ else if(k==='shopping'){
+  el.innerHTML=`<label>${S().item} <input id="t1"></label><label>${S().qty} <input id="t2" type="number" value="1" min="1"></label>
+  <label>${S().price} <input id="t3" type="number" value="0" min="0" step="0.01"></label><button id="add">${S().add}</button>
+  <h3>${S().records}</h3><ul id="list"></ul><p id="tot"></p>`+reference()+glossary();
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'shop')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> × ${r.q} — ${num(r.q*r.p)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('tot').textContent=S().grandTotal+' '+num(a.reduce((s,r)=>s+r.q*r.p,0));
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'shop',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'shop')||'[]');
+   a.push({t:$('t1').value,q:Math.max(1,+$('t2').value||1),p:Math.max(0,+$('t3').value||0)});
+   localStorage.setItem(NS+'shop',JSON.stringify(a));$('t1').value='';draw()};
+  draw();
+ }
+ else if(k==='log'){
+  el.innerHTML=`<label>${S().logTitle} <input id="t1"></label><label>${S().logDetail} <input id="t2"></label>
+  <button id="add">${S().add}</button><h3>${S().records}</h3><ul id="list"></ul>`+reference()+glossary();
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> — ${escH(r.d)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'log',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   a.push({t:$('t1').value,d:$('t2').value});localStorage.setItem(NS+'log',JSON.stringify(a));$('t1').value=$('t2').value='';draw()};
+  draw();
+ }
+ else if(k==='boxes'){
+  el.innerHTML=`<label>${S().volume} <input id="vol" type="number" value="6" min="0.1" step="0.1"></label>
+  <label>${S().boxVol} <input id="bv" type="number" value="0.06" min="0.01" step="0.01"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{$('out').textContent=S().boxes+' '+Math.ceil(Math.max(0.1,+$('vol').value)/Math.max(0.01,+$('bv').value))};
+  $('vol').oninput=upd;$('bv').oninput=upd;upd();
+ }
+ else if(k==='savings'){
+  el.innerHTML=`<label>${S().goal} <input id="goal" type="number" value="3000" min="1"></label>
+  <label>${S().months} <input id="mo" type="number" value="12" min="1"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{$('out').textContent=S().monthly+' '+num(Math.max(1,+$('goal').value)/Math.max(1,+$('mo').value))};
+  $('goal').oninput=upd;$('mo').oninput=upd;upd();
+ }
+ else if(k==='reading'){
+  el.innerHTML=`<label>${S().pagesLeft} <input id="pl" type="number" value="240" min="1"></label>
+  <label>${S().pagesDay} <input id="pd" type="number" value="20" min="1"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{const days=Math.ceil(Math.max(1,+$('pl').value)/Math.max(1,+$('pd').value));
+   const d=new Date(Date.now()+days*86400000);
+   $('out').textContent=S().days+' '+days+' · '+S().finish+' '+d.toLocaleDateString()};
+  $('pl').oninput=upd;$('pd').oninput=upd;upd();
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
